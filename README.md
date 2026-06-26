@@ -1,8 +1,3 @@
-
-
-<!--
-**Dinesh6996/Dinesh6996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Hi 👋, I'm Badavath Dinesh Naik
 
 ### Aspiring Software Developer | Python Developer | Machine Learning Enthusiast
